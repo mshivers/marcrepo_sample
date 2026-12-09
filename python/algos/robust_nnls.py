@@ -34,7 +34,7 @@ class FittingData:
 
     def __repr__(self):
         return "FittingData('%s')" % self.path
-
+    
     def __init__(self, path):
         path = path.strip()
         self.path=Path(path)
