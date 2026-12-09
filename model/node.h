@@ -277,7 +277,7 @@ struct ValueNode : public Node {
                 if (not valid()) LOG_INFO() << "Node invalid after compute() with parents all valid:  " << defaultName();
             } else {
                 //only change status if it's currently OK.
-                //if it's currently INIT, changing it will FUBAR stuff
+                //if it's currently INIT, changing it will corrupt the state
                 if ( valid() ) {
                     status_ = StatusCode::INVALID;
                 }
